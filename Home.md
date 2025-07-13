@@ -1,5 +1,5 @@
-Welcome to the documents wiki!
+# Welcome to the documents wiki!
 
-* Rihlaperä
+* [[Rihlaperä]]
 * Nyrölä
 * Hankasalmi
